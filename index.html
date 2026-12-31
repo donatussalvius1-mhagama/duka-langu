@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="sw">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Duka Langu - nunua bidhaa unazohitaji mtandaoni." />
+    <title>Duka Langu</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Duka Langu">
+        <span class="brand-mark">D</span>
+        <span>Duka Langu</span>
+      </a>
+      <nav class="nav" aria-label="Menyu kuu">
+        <a class="active" href="#bidhaa">Bidhaa</a>
+        <a href="#about">Kutuhusu</a>
+        <a href="#contact">Wasiliana</a>
+      </nav>
+      <button class="cart-button" type="button" aria-label="Fungua kikapu">
+        Kikapu <span id="cart-count">0</span>
+      </button>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Ununuzi rahisi, wa haraka</p>
+          <h1>Bidhaa nzuri kwa bei inayofaa.</h1>
+          <p>Chagua bidhaa unazohitaji, ongeza kwenye kikapu, kisha tuwasiliane kwa ankara yako.</p>
+          <a class="primary-button" href="#bidhaa">Tazama bidhaa</a>
+        </div>
+        <div class="hero-art" aria-label="Manyoya ya mifuko ya maduka">
+          <div class="bag bag-back"></div>
+          <div class="bag bag-front"><span>DL</span></div>
+          <div class="spark spark-one"></div>
+          <div class="spark spark-two"></div>
+        </div>
+      </section>
+
+      <section class="catalog" id="bidhaa">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Katalogi</p>
+            <h2>Bidhaa maarufu</h2>
+          </div>
+          <label class="search">
+            <span class="sr-only">Tafuta bidhaa</span>
+            <input id="search" type="search" placeholder="Tafuta bidhaa..." />
+          </label>
+        </div>
+        <div class="product-grid" id="product-grid"></div>
+      </section>
+
+      <section class="about" id="about">
+        <div>
+          <p class="eyebrow">Kwa nini sisi</p>
+          <h2>Huduma nzuri, bei wazi.</h2>
+        </div>
+        <p>Tunatoa bidhaa zilizochaguliwa kwa uangalifu, malipo rahisi na usafirishaji salama ndani ya eneo lako.</p>
+      </section>
+    </main>
+
+    <footer id="contact">
+      <div class="brand footer-brand">
+        <span class="brand-mark">D</span>
+        <span>Duka Langu</span>
+      </div>
+      <p>Wasiliana nasi kwa ankara na usafirishaji.</p>
+      <a href="mailto:hello@dukalangu.example">hello@dukalangu.example</a>
+    </footer>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="app.js"></script>
+  </body>
+</html>
